@@ -1,3 +1,37 @@
+## [0.2.1] - 2026-12-01
+
+### 🐛 Bug Fixes
+
+- Remove debug output and unused request handling
+
+### 📚 Documentation
+
+- Add the feature work checkpoint pointer
+
+### 🎨 Styling
+
+- Apply black formatting
+
+### ⚙️ Miscellaneous Tasks
+
+- *(release)* Merge master into develop after v0.2.0
+- Update dependencies (uv lock --upgrade)
+- Set Python version
+- Update dependencies (uv lock --upgrade)
+- Update dependencies (uv lock --upgrade)
+- Update dependencies (uv lock --upgrade)
+- Update dependencies (uv lock --upgrade)
+- Update dependencies (uv lock --upgrade)
+- Update dependencies (uv lock --upgrade)
+- Update dependencies (uv lock --upgrade)
+- Update dependencies (uv lock --upgrade)
+- Update dependencies (uv lock --upgrade)
+- Update dependencies (uv lock --upgrade)
+- Update dependencies (uv lock --upgrade)
+- Update dependencies (uv lock --upgrade)
+- Update dependencies (uv lock --upgrade)
+- Use Python 3.14 in workflows
+- Target Python 3.14 in the lint step
 ## [0.2.0] - 2026-08-28
 
 ### 🚀 Features

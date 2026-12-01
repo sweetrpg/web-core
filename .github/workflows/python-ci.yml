@@ -28,7 +28,7 @@ jobs:
                 include:
                     - {
                           name: Linux,
-                          python: "3.11",
+                          python: "3.14",
                           os: ubuntu-latest,
                       }
         steps:
@@ -89,7 +89,7 @@ jobs:
             - name: install-uv
               uses: astral-sh/setup-uv@v5
               with:
-                  python-version: "3.11"
+                  python-version: "3.14"
             - name: sync-deps
               run: uv sync --group docs --frozen
             - name: make-docs
