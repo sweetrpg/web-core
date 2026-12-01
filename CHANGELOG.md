@@ -1,3 +1,10 @@
+## [0.2.2] - 2026-12-01
+
+### ⚙️ Miscellaneous Tasks
+
+- *(release)* Merge master into develop after v0.2.1
+- Remove outdated comments
+- *(debug)* Drop previous-tag lookup from debug workflow
 ## [0.2.1] - 2026-12-01
 
 ### 🐛 Bug Fixes
