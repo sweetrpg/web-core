@@ -63,19 +63,7 @@ def populate_session() -> None:
     # X-Forwarded-Proto: http
     # X-Forwarded-Server: traefik-m5tc5
     # X-Forwarded-User: github|419457
-    current_app.logger.debug(f"SESSION: {session}")
-    current_app.logger.debug(f"HEADERS: {request.headers}")
-    current_app.logger.debug(f"COOKIES: {request.cookies}")
-    current_app.logger.debug(f"ARGS: {request.args}")
-
     if constants.SWEETRPG_AUTH_KEY in request.cookies:
         current_app.logger.info("Setting user info from 'sweetrpg-auth' cookie.")
         userinfo = request.cookies[constants.SWEETRPG_AUTH_KEY]
         session[constants.PROFILE_KEY] = userinfo
-
-    current_app.logger.info("Setting session values from request X-Forwarded-* headers")
-    session[constants.SESSION_ACCESS_TOKEN] = request.headers.get(
-        "X-Forwarded-Access-Token"
-    )
-    session[constants.SESSION_EMAIL] = request.headers.get("X-Forwarded-Email")
-    session[constants.SESSION_USER_ID] = request.headers.get("X-Forwarded-User")
