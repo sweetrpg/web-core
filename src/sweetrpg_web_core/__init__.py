@@ -1,6 +1,5 @@
 # -*- coding: utf-8 -*-
-"""
-"""
+""" """
 
 __title__ = "SweetRPG Web Core"
 __description__ = "Common code for Web frontend microservice applications"
